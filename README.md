@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/Font-Galmuri%20(OFL)-555555?style=flat-square" alt="Font" />
 </p>
 
-[Documentation](#) · [Components](#) · [Contact](mailto:jeom.design@gmail.com)
+[Website](https://jeom-design.github.io/) · [Documentation](https://jeom-design.github.io/start.html) · [Components](https://jeom-design.github.io/components.html) · [Contact](mailto:jeom.design@gmail.com)
 
 </div>
 
